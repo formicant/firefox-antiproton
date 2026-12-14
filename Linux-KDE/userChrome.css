@@ -3,6 +3,12 @@
   border-radius: 0 !important;
 }
 
+/* Window border */
+body {
+  box-sizing: border-box;
+  border: solid 1px #444 !important;
+}
+
 /* Compact menus */
 menu, menuitem, menucaption, .subview-subheader,
 panelview .toolbarbutton-1, .subviewbutton,
@@ -15,13 +21,27 @@ panelview .toolbarbutton-1, .subviewbutton,
   border: none !important;
 }
 
+/* Compact extension toolbar buttons */
+toolbar .toolbaritem-combined-buttons {
+  margin-inline: 0 !important;
+}
+
 /* Compact and white url field  */
 .urlbar-container {
   padding-block: 2px !important;
 }
 .urlbar-background {
   background-color: #fff !important;
-  border-color: #ddd !important;
+  border-color: #ccc !important;
+}
+
+/* Compact url popup */
+.urlbarView {
+  padding: 0 !important;
+  border: solid 1px #ccc !important;
+}
+.urlbarView-row-inner {
+  padding-block: 2px !important;
 }
 
 /* Compact full-height tabs */
