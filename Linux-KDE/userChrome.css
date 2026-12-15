@@ -4,7 +4,7 @@
 }
 
 /* Window border */
-body {
+html[sizemode="normal"] body {
   box-sizing: border-box;
   border: solid 1px #444 !important;
 }
